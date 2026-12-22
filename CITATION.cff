@@ -1,0 +1,66 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: UPPERCASE_IS_ALL_YOU_NEED
+repository-code: https://github.com/ASSERT-KTH/UPPERCASE_IS_ALL_YOU_NEED
+authors:
+- family-names: Andersson
+  given-names: Vivi
+- family-names: Baudry
+  given-names: Benoit
+- family-names: Bobadilla
+  given-names: Sofia
+- family-names: Christensen
+  given-names: Ludvig
+- family-names: Cofano
+  given-names: Serena
+- family-names: Etemadi
+  given-names: Khashayar
+- family-names: Liu
+  given-names: Raphina
+- family-names: Monperrus
+  given-names: Martin
+- family-names: Reyes García
+  given-names: Frank
+- family-names: Ron
+  given-names: Javier
+- family-names: Sharma
+  given-names: Aman
+- family-names: Tiwari
+  given-names: Deepika
+- family-names: Toady
+  given-names: Tim
+preferred-citation:
+  type: conference-paper
+  title: UPPERCASE IS ALL YOU NEED
+  authors:
+  - family-names: Andersson
+    given-names: Vivi
+  - family-names: Baudry
+    given-names: Benoit
+  - family-names: Bobadilla
+    given-names: Sofia
+  - family-names: Christensen
+    given-names: Ludvig
+  - family-names: Cofano
+    given-names: Serena
+  - family-names: Etemadi
+    given-names: Khashayar
+  - family-names: Liu
+    given-names: Raphina
+  - family-names: Monperrus
+    given-names: Martin
+  - family-names: Reyes García
+    given-names: Frank
+  - family-names: Ron
+    given-names: Javier
+  - family-names: Sharma
+    given-names: Aman
+  - family-names: Tiwari
+    given-names: Deepika
+  - family-names: Toady
+    given-names: Tim
+  year: 2025
+  collection-title: 'SIGBOVIK: A Record of the Proceedings of SIGBOVIK 2025'
+  doi: 10.5281/zenodo.20309665
+  url: https://kth.diva-portal.org/smash/get/diva2:1954037/FULLTEXT01.pdf
